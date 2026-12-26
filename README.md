@@ -67,7 +67,7 @@ Frontend UI (Streamlit)
 💻 Setup
 
 ```bash
-git clone https://github.com/frida0811/aurora-chatbot.git
+git clone https://github.com/LinzhouZZZZZ/aurora-chatbot.git
 cd aurora-chatbot
 pip install -r requirements.txt
 streamlit run Chatweb.py
@@ -88,9 +88,9 @@ aurora-chatbot/
 
 ---
 
-👩‍💻 Contributor Roles
+## Contributor Roles
 
-- Frida YuZhao  
+- [Albert Zhao](https://github.com/LinzhouZZZZZ)  
   - Frontend design & UI development  
   - Local database integration  
   - Cloud and local deployment management
